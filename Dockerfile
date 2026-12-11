@@ -1,1 +1,1 @@
-FROM traefik:3.8.1
+FROM traefik:3.8.2
